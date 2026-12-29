@@ -1,0 +1,43 @@
+{
+    "name": "Three.js Dev Container",
+    "build": {
+        "dockerfile": "dockerfile.yaml"
+    },
+    "mounts": [
+        "source=${localEnv:HOME}/.ssh,target=/home/node/.ssh,type=bind",
+		"source=${localEnv:HOME}/.gitconfig,target=/home/node/.gitconfig,type=bind"
+	],
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "extensions": {
+                    "verifySignature": false
+                },
+                "terminal.integrated.defaultProfile.linux": "zsh",
+                "terminal.integrated.profiles.linux": {
+                    "bash": {
+                        "path": "bash",
+                        "icon": "terminal-bash"
+                    }
+                }
+            },
+            "extensions": [
+                // "DotJoshJohnson.xml",
+                // "dbaeumer.vscode-eslint",
+                // "eamodio.gitlens",
+                // "esbenp.prettier-vscode",
+                // "GitLab.gitlab-workflow@3.101.1",
+                // "mechatroner.rainbow-csv",
+                // "ms-python.flake8@2023.6.0",
+                // "ms-python.isort@2023.10.1",
+                // "ms-python.python@2023.16.0",
+                // "ms-python.vscode-pylance@2023.10.40",
+                // "mutantdino.resourcemonitor",
+                // "redhat.vscode-yaml",
+                // "yzhang.markdown-all-in-one",
+                "GitHub.copilot",
+                "GitHub.copilot-chat"
+            ]
+        }
+    }
+}

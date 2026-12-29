@@ -1,0 +1,8 @@
+FROM mcr.microsoft.com/devcontainers/javascript-node:26-trixie
+
+# Optional: system tools useful for asset pipelines (e.g., gltf-transform, sharp, git-lfs)
+RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
+    && apt-get -y install --no-install-recommends curl ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+USER node
